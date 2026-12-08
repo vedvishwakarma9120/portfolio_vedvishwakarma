@@ -1,45 +1,8 @@
-/* ============================================================
-       EDIT YOUR INFO HERE — single source of truth
-       ============================================================ */
-    const CONFIG = {
-      name: "Ved",
-      fullName: "Ved Vishwakarma",
-      initials: "VV",
-      role: "Software Engineer & Full Stack Web Developer",
-      email: "vedsharma870748@gmail.com",
-      socials: { 
-        linkedin: "https://linkedin.com/in/ved-vishwakarma", 
-        github: "https://github.com/vedvishwakarma9120", 
-        leetcode: "https://leetcode.com/u/vedvishwakarma/", 
-        instagram: "#" 
-      },
-      resumeLink: "https://drive.google.com/file/d/1i_jP_VszegML71Z2WiWHiUIwYhRsw5vE/preview",
-      resumeDownload: "https://drive.google.com/uc?export=download&id=1i_jP_VszegML71Z2WiWHiUIwYhRsw5vE",
-      intro: "Passionate Computer Science Engineer and Full Stack Developer with hands-on experience in building real-world web applications using the MERN stack. Proficient in C++, Python, and JavaScript with a strong command of Data Structures & Algorithms. Skilled at designing scalable, user-focused products — from AI-integrated platforms to automation tools. Currently in the final year of B.Tech (CSE), driven by a passion for software engineering, problem-solving, and building impactful products.",
-      story: "My journey is fueled by a passion for software engineering, problem-solving, and building impactful products. As a B.Tech Final Year Student at Kanpur Institute of Technology, I've focused on mastering full-stack web applications, competitive programming, and regular practice of Data Structures & Algorithms in C++ to solve complex challenges.",
-      goals: "I'm dedicated to building scalable, user-focused products. I continuously learn new technologies by building real-world projects, diving deep into documentation, and acquiring industry-recognized certifications."
-    };
+function uiIcon(name) {
+  return `<svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-${name}"></use></svg>`;
+}
 
-    const SKILLS = {
-      "Programming Languages": { color: "var(--amber)", items: [["C++", 90], ["Python", 82], ["JavaScript", 88]] },
-      "Web Development": { color: "var(--lavender)", items: [["React.js", 86], ["Node.js", 80], ["Express.js", 78], ["MongoDB", 78], ["HTML & CSS", 95]] },
-      "Computer Science": { color: "var(--mint)", items: [["DSA (in C++)", 85], ["OOP Concepts", 88], ["System Design", 70], ["Machine Learning", 65]] },
-      "Tools & Technologies": { color: "var(--sky)", items: [["Git & GitHub", 92], ["VS Code", 95], ["Jupyter Notebook", 80]] }
-    };
-
-    const HOBBIES = [
-      { icon: "💻", title: "Tinkering with Tech", desc: "Setting up weird dev environments, breaking my own machine, and fixing it again — for fun." },
-      { icon: "🎮", title: "Gaming", desc: "Strategy games and the occasional late-night ranked match to unwind." },
-      { icon: "🎵", title: "Music", desc: "Always coding with something playing in the background, depending on the bug." },
-      { icon: "📚", title: "Reading", desc: "Tech blogs, sci-fi, and the odd book that has nothing to do with computers." },
-      { icon: "📷", title: "Photography", desc: "Capturing little everyday moments that are easy to scroll past." },
-      { icon: "✈️", title: "Exploring", desc: "New places, new street food, new perspective — even the next town over." }
-    ];
-
-    const PROJECTS = [
-      { name: "ZuxterX", image: "zuxter-x.jpg", desc: "A sleek web platform built to showcase cutting-edge design and premium interactivity.", tech: ["React", "Tailwind CSS", "Vite"], github: "https://github.com/vedvishwakarma9120/ZuxterX.git", demo: "https://zuxter-x.vercel.app/" }
-    ];
-
+const CONFIG = {name: "Ved", email: "vedsharma870748@gmail.com", socials: {linkedin: "https://www.linkedin.com/in/ved-vishwakarma", github: "https://github.com/vedvishwakarma9120"}};
     const RINGING_PHONE_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><path d="M12 18h.01"></path><path d="M2 8a5 5 0 0 0 0 8"></path><path d="M22 8a5 5 0 0 1 0 8"></path></svg>';
     const RESUME_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>';
     const BOT_SVG = '<svg class="bot-icon-svg" viewBox="0 0 100 100" fill="currentColor" style="width:16px;height:16px;vertical-align:middle;"><line x1="50" y1="35" x2="50" y2="21" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="50" cy="18" r="5" fill="currentColor"/><path d="M37 35 V26 H22 V18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="16" r="5" fill="currentColor"/><path d="M63 35 V26 H78 V18" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="78" cy="16" r="5" fill="currentColor"/><rect x="14" y="46" width="6.5" height="17" rx="3.25" fill="currentColor"/><rect x="79.5" y="46" width="6.5" height="17" rx="3.25" fill="currentColor"/><path d="M28 35 H72 C77.5 35 82 39.5 82 45 V63 C82 68.5 77.5 73 72 73 H36 L24 83 V73 H28 C22.5 73 18 68.5 18 63 V45 C18 39.5 22.5 35 28 35 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38.5" cy="52.5" r="4.5" fill="currentColor"/><circle cx="61.5" cy="52.5" r="4.5" fill="currentColor"/><line x1="42" y1="63.5" x2="58" y2="63.5" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>';
@@ -51,7 +14,7 @@
       { id: "experience", label: "Experience", glyph: "XP", color: "var(--sky)" },
       { id: "skills", label: "My Skills", glyph: "<>", color: "var(--lavender)" },
       { id: "projects", label: "My Projects", glyph: "▣", color: "var(--sky)" },
-      { id: "cp", label: "Comp Programming", glyph: "CP", color: "var(--amber)" },
+      { id: "cp", label: "Coding practice", glyph: "CP", color: "var(--amber)" },
       { id: "certifications", label: "Certificates", glyph: "CR", color: "var(--amber)" },
       { id: "resume", label: "Resume", glyph: RESUME_SVG, color: "var(--lavender)" },
       { id: "contact", label: "Contact Me", glyph: RINGING_PHONE_SVG, color: "var(--coral)" }
@@ -182,14 +145,14 @@
 
     const WINDOW_DEFS = {
       ai_bot: { title: "Ved AI Assistant", glyph: BOT_SVG, color: "var(--sky)", w: 520, h: 580, render: renderAiChat },
-      about: { title: "About Me", glyph: "AB", color: "var(--amber)", w: 680, h: 420, render: renderAbout },
-      education: { title: "Education", glyph: "ED", color: "var(--mint)", w: 640, h: 380, render: renderEducation },
-      experience: { title: "Experience", glyph: "XP", color: "var(--sky)", w: 720, h: 480, render: renderExperience },
-      skills: { title: "My Skills", glyph: "<>", color: "var(--lavender)", w: 680, h: 480, render: renderSkills },
-      projects: { title: "My Projects", glyph: "▣", color: "var(--sky)", w: 760, h: 520, render: renderProjects },
-      cp: { title: "Comp Programming", glyph: "CP", color: "var(--amber)", w: 440, h: 280, render: renderCP },
-      certifications: { title: "Certifications", glyph: "CR", color: "var(--amber)", w: 640, h: 380, render: renderCertifications },
-      resume: { title: "My Resume", glyph: RESUME_SVG, color: "var(--lavender)", w: 740, h: 620, render: renderResume },
+      about: { title: "About Me", glyph: "AB", color: "var(--amber)", w: 680, h: 420, render: () => document.getElementById("profile-About").innerHTML },
+      education: { title: "Education", glyph: "ED", color: "var(--mint)", w: 640, h: 380, render: () => document.getElementById("profile-Education").innerHTML },
+      experience: { title: "Experience", glyph: "XP", color: "var(--sky)", w: 720, h: 480, render: () => document.getElementById("profile-Experience").innerHTML },
+      skills: { title: "My Skills", glyph: "<>", color: "var(--lavender)", w: 680, h: 480, render: () => document.getElementById("profile-Skills").innerHTML },
+      projects: { title: "My Projects", glyph: "▣", color: "var(--sky)", w: 760, h: 520, render: () => document.getElementById("profile-Projects").innerHTML },
+      cp: { title: "Coding practice", glyph: "CP", color: "var(--amber)", w: 440, h: 280, render: () => document.getElementById("profile-CP").innerHTML },
+      certifications: { title: "Certifications", glyph: "CR", color: "var(--amber)", w: 640, h: 380, render: () => document.getElementById("profile-Certifications").innerHTML },
+      resume: { title: "My Resume", glyph: RESUME_SVG, color: "var(--lavender)", w: 740, h: 620, render: () => document.getElementById("profile-Resume").innerHTML },
       contact: { title: "Contact Me", glyph: RINGING_PHONE_SVG, color: "var(--coral)", w: 680, h: 460, render: renderContact }
     };
 
@@ -290,7 +253,6 @@
       focusWindow(id);
       try { sfx.open(); } catch (e) { }
 
-      if (id === "skills") setTimeout(() => animateSkillBars(el), 80);
       if (id === "contact") wireContactForm(el);
       if (id === "resume") setTimeout(() => toggleMaximize(id), 50);
       if (id === "ai_bot") {
@@ -424,170 +386,6 @@
     /* ============================================================
        WINDOW CONTENT RENDERERS
        ============================================================ */
-    function renderAbout() {
-      return (
-        '<div class="win-section about-grid">' +
-        '<div class="avatar-wrap">' +
-        '<div class="avatar-ring"><div class="avatar"><img src="pfp.jpg" alt="' + CONFIG.name + '" style="width:100%;height:100%;border-radius:50%;object-fit:cover;" onerror="this.style.display=\'none\'; this.parentElement.innerHTML=\'' + CONFIG.initials + '\'" /></div></div>' +
-        '<div class="avatar-caption">' + CONFIG.role + '</div>' +
-        '</div>' +
-        '<div class="about-text">' +
-        '<h3>Hey, I\'m ' + CONFIG.fullName + ' <span class="wave">👋</span></h3>' +
-        '<p>' + CONFIG.intro + '</p>' +
-        '<h4>My Story</h4><p>' + CONFIG.story + '</p>' +
-        '<h4>Where I\'m Headed</h4><p>' + CONFIG.goals + '</p>' +
-        '</div>' +
-        '</div>'
-      );
-    }
-
-    function renderEducation() {
-      return (
-        '<div class="win-section">' +
-        '<h3>Education</h3>' +
-        '<div style="border-left:2px solid var(--amber);padding-left:16px;margin:16px 0;">' +
-        '<h4 style="margin:0 0 4px;font-size:1rem;color:var(--text);">B.Tech Computer Science Engineering (CSE)</h4>' +
-        '<div style="font-size:.85rem;color:var(--amber);font-family:var(--font-display);margin-bottom:6px;">2023 – 2027</div>' +
-        '<p style="margin:0;font-size:.9rem;color:var(--text-dim);">Kanpur Institute of Technology, Kanpur, Uttar Pradesh</p>' +
-        '</div>' +
-        '</div>'
-      );
-    }
-
-    function renderCP() {
-      return (
-        '<div class="win-section" style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:16px;padding:10px 0;">' +
-        '<div style="width:100px;height:100px;border-radius:16px;background:rgba(255,255,255,0.03);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:transform .2s ease;" onmouseover="this.style.transform=\'scale(1.05)\'" onmouseout="this.style.transform=\'scale(1)\'">' +
-        '<img src="leetcode-logo.png" alt="LeetCode" style="max-width:80%;max-height:80%;object-fit:contain;" />' +
-        '</div>' +
-        '<a href="https://leetcode.com/u/vedvishwakarma/" target="_blank" rel="noopener" class="project-link demo" style="width:180px;text-align:center;padding:10px 0;font-weight:700;text-decoration:none;">LeetCode Profile</a>' +
-        '</div>'
-      );
-    }
-
-    function renderExperience() {
-      return (
-        '<div class="win-section">' +
-        '<h3>Professional Experience</h3>' +
-        '<div style="margin:16px 0;">' +
-        '<div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">' +
-        '<h4 style="margin:0;font-size:1rem;color:var(--text);">Full Stack Developer (Self-Initiated Projects)</h4>' +
-        '<span style="font-size:.78rem;color:var(--sky);font-family:var(--font-display);">2025 – Present</span>' +
-        '</div>' +
-        '<div style="font-size:.84rem;color:var(--text-dim);margin:4px 0 12px;">B.Tech Final Year Student, Kanpur Institute of Technology</div>' +
-        '<ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:.88rem;color:var(--text-dim);line-height:1.5;">' +
-        '<li>Built and deployed multiple full-stack web applications independently, applying MERN stack and Flask/Python backends.</li>' +
-        '<li>Practiced Data Structures & Algorithms regularly in C++ on competitive programming platforms to strengthen problem-solving.</li>' +
-        '<li>Maintained all projects using Git and GitHub, following structured version control practices including branching and commit documentation.</li>' +
-        '<li>Continuously learning new technologies by building real projects, reading documentation, and completing industry certifications.</li>' +
-        '</ul>' +
-        '</div>' +
-        '</div>'
-      );
-    }
-
-    function renderCertifications() {
-      return (
-        '<div class="win-section">' +
-        '<h3>Awards & Certifications</h3>' +
-        '<ul style="list-style-type:none;padding:0;margin:16px 0;display:flex;flex-direction:column;gap:14px;">' +
-        '<li style="display:flex;align-items:start;gap:10px;">' +
-        '<span style="color:var(--lavender);font-size:1.1rem;">🏆</span>' +
-        '<div>' +
-        '<div style="font-weight:600;font-size:.92rem;">MERN Stack Web Development</div>' +
-        '<div style="font-size:.78rem;color:var(--text-dim);">Udemy (2025)</div>' +
-        '</div>' +
-        '</li>' +
-        '<li style="display:flex;align-items:start;gap:10px;">' +
-        '<span style="color:var(--lavender);font-size:1.1rem;">🏆</span>' +
-        '<div>' +
-        '<div style="font-weight:600;font-size:.92rem;">EA Sports Game Development Program</div>' +
-        '<div style="font-size:.78rem;color:var(--text-dim);">Electronic Arts / Forage (2026)</div>' +
-        '</div>' +
-        '</li>' +
-        '</ul>' +
-        '</div>'
-      );
-    }
-
-    function renderSkills() {
-      let html = '<div class="win-section"><div class="skill-cats">';
-      Object.keys(SKILLS).forEach(cat => {
-        const data = SKILLS[cat];
-        html += '<div class="skill-cat">' +
-          '<div class="skill-cat-title"><span class="skill-cat-dot" style="background:' + data.color + '"></span>' + cat + '</div>';
-        data.items.forEach(([name, pct]) => {
-          html += '<div class="skill-row">' +
-            '<div class="skill-row-top"><span>' + name + '</span><span>' + pct + '%</span></div>' +
-            '<div class="skill-bar-track"><div class="skill-bar-fill" data-target="' + pct + '" style="background:' + data.color + '"></div></div>' +
-            '</div>';
-        });
-        html += '</div>';
-      });
-      html += '</div></div>';
-      return html;
-    }
-    function animateSkillBars(windowEl) {
-      const bars = windowEl.querySelectorAll(".skill-bar-fill");
-      bars.forEach(bar => { requestAnimationFrame(() => { bar.style.width = bar.dataset.target + "%"; }); });
-    }
-
-    function renderHobbies() {
-      let html = '<div class="win-section"><h3>What I do for fun</h3><p>A few things outside the code editor.</p><div class="hobby-grid">';
-      HOBBIES.forEach(h => {
-        html += '<div class="hobby-card"><span class="hobby-icon">' + h.icon + '</span><h5>' + h.title + '</h5><p>' + h.desc + '</p></div>';
-      });
-      html += '</div></div>';
-      return html;
-    }
-
-    function renderProjects() {
-      let html = '<div class="win-section"><h3>Things I\'ve built</h3><p>A few projects worth a closer look.</p><div class="project-grid">';
-      PROJECTS.forEach(p => {
-        let thumbHtml = '';
-        if (p.image) {
-          thumbHtml = '<img src="' + p.image + '" alt="' + p.name + '" style="width:100%;height:100%;object-fit:cover;" />';
-        } else {
-          thumbHtml = p.icon;
-        }
-        html += '<div class="project-card">' +
-          '<div class="project-thumb" style="--p1:' + (p.p1 || '#14131f') + ';--p2:' + (p.p2 || '#1d1b2a') + '">' + thumbHtml + '</div>' +
-          '<div class="project-info">' +
-          '<h5>' + p.name + '</h5>' +
-          '<p>' + p.desc + '</p>' +
-          '<div class="tech-tags">' + p.tech.map(t => '<span class="tech-tag">' + t + '</span>').join("") + '</div>' +
-          '<div class="project-links">' +
-          '<a class="project-link" href="' + p.github + '" target="_blank" rel="noopener">GitHub</a>' +
-          '<a class="project-link demo" href="' + p.demo + '" target="_blank" rel="noopener">Live Demo</a>' +
-          '</div>' +
-          '</div>' +
-          '</div>';
-      });
-      html += '</div></div>';
-      return html;
-    }
-
-    function renderResume() {
-      const GDRIVE_FILE_ID = '1i_jP_VszegML71Z2WiWHiUIwYhRsw5vE';
-      const previewUrl = 'https://drive.google.com/file/d/' + GDRIVE_FILE_ID + '/preview';
-      const downloadUrl = 'https://drive.google.com/uc?export=download&id=' + GDRIVE_FILE_ID;
-
-      return (
-        '<div class="win-section" style="display:flex; flex-direction:column; height:100%;">' +
-        '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:14px; flex:0 0 auto;">' +
-        '<div>' +
-        '<h3 style="margin:0;">My Resume</h3>' +
-        '<p style="margin:4px 0 0; font-size:.84rem; color:var(--text-dim);">View or download my latest resume below.</p>' +
-        '</div>' +
-        '<a href="' + downloadUrl + '" target="_blank" rel="noopener" class="project-link demo" style="width:auto; padding:10px 24px; font-weight:700; display:inline-flex; align-items:center; gap:8px; text-decoration:none;">' +
-        '<span>📥</span> Download PDF' +
-        '</a>' +
-        '</div>' +
-        '<iframe src="' + previewUrl + '" style="width:100%; flex:1 1 auto; min-height:300px; border:none; border-radius:10px; background:white;" allow="autoplay"></iframe>' +
-        '</div>'
-      );
-    }
-
     function renderContact() {
       return (
         '<div class="win-section"><div class="contact-wrap">' +
@@ -599,7 +397,7 @@
         '</form>' +
         '<div class="contact-side">' +
         '<div><h4 style="margin:0 0 8px;color:var(--coral);font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;">Reach me</h4>' +
-        '<div class="contact-email">' + CONFIG.email + '</div></div>' +
+        '<div class="contact-email">' + CONFIG.email + '</div><a href="tel:+919120312730">+91 91203 12730</a></div>' +
         '<div><h4 style="margin:0 0 8px;color:var(--coral);font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;">Elsewhere</h4>' +
         '<div class="social-row">' +
         '<a class="social-btn" href="' + CONFIG.socials.linkedin + '" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="linkedin-icon.png" alt="LinkedIn" style="width:100%;height:100%;object-fit:cover;border-radius:9px;" /></a>' +
@@ -666,7 +464,7 @@
         '<div class="ai-msg-avatar bot-av">' + BOT_SVG + '</div>' +
         '<div>' +
         '<div style="font-weight:700;font-size:.88rem;color:var(--text);">Ved AI Assistant</div>' +
-        '<div style="font-size:.74rem;color:var(--text-dim);">Trained on Ved\'s verified resume & portfolio</div>' +
+        '<div style="font-size:.74rem;color:var(--text-dim);">Answers from Ved\'s resume</div>' +
         '</div>' +
         '</div>' +
         '<div class="ai-chat-status-badge"><span>●</span> Online</div>' +
@@ -675,16 +473,16 @@
         '<div class="ai-msg-row bot">' +
         '<div class="ai-msg-avatar bot-av">' + BOT_SVG + '</div>' +
         '<div class="ai-msg-bubble">' +
-        '<p>👋 Hello! I am <strong>Ved\'s AI Assistant</strong>.</p>' +
+        '<p>' + uiIcon("chat") + ' Hello! I am <strong>Ved\'s AI Assistant</strong>.</p>' +
         '<p>Ask me anything about Ved\'s skills, projects, educational background, or why you should hire him!</p>' +
         '</div>' +
         '</div>' +
         '</div>' +
         '<div class="ai-chat-chips-wrap">' +
-        '<button class="ai-chip-btn" data-query="What are Ved\'s core technical skills?">⚡ Core Skills</button>' +
-        '<button class="ai-chip-btn" data-query="Tell me about Ved\'s featured projects.">🚀 Projects</button>' +
-        '<button class="ai-chip-btn" data-query="What is Ved\'s education and college?">🎓 Education</button>' +
-        '<button class="ai-chip-btn" data-query="Why should I hire Ved for full-stack engineering?">💼 Why hire Ved?</button>' +
+        '<button class="ai-chip-btn" data-query="What are Ved\'s core technical skills?">' + uiIcon("code") + ' Core Skills</button>' +
+        '<button class="ai-chip-btn" data-query="Tell me about Ved\'s featured projects.">' + uiIcon("folder") + ' Projects</button>' +
+        '<button class="ai-chip-btn" data-query="What is Ved\'s education and college?">' + uiIcon("cap") + ' Education</button>' +
+        '<button class="ai-chip-btn" data-query="Why should I hire Ved for full-stack engineering?">' + uiIcon("briefcase") + ' Why hire Ved?</button>' +
         '</div>' +
         '<form class="ai-chat-input-area" id="ai-chat-form">' +
         '<input type="text" class="ai-chat-input" id="ai-chat-input" placeholder="Ask anything about Ved..." autocomplete="off" />' +
@@ -719,36 +517,35 @@
         let escaped = text
           .replace(/&/g, "&amp;")
           .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;");
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
 
         // Convert [Label](url) into clean clickable links
-        escaped = escaped.replace(/\[([^\]]+)\]\((https?:\/\/[^\s\)]+|mailto:[^\s\)]+)\)/g, '<a href="$2" target="_blank" rel="noopener" class="ai-chat-link">$1 ↗</a>');
+        escaped = escaped.replace(/\[([^\]]+)\]\((https?:\/\/[^\s\)]+|mailto:[^\s\)]+)\)/g, '<a href="$2" target="_blank" rel="noopener" class="ai-chat-link">$1 ' + uiIcon("external") + '</a>');
 
         // Convert bare URLs that aren't inside tags
-        escaped = escaped.replace(/(^|[\s(])(https?:\/\/[^\s\)<>]+)/g, '$1<a href="$2" target="_blank" rel="noopener" class="ai-chat-link">$2 ↗</a>');
+        escaped = escaped.replace(/(^|[\s(])(https?:\/\/[^\s\)<>]+)/g, '$1<a href="$2" target="_blank" rel="noopener" class="ai-chat-link">$2 ' + uiIcon("external") + '</a>');
 
         escaped = escaped.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
-        escaped = escaped.replace(/\*(.*?)\*/g, '<em>$1</em>');
+        escaped = escaped.replace(/\*(\S[^*\n]*?)\*/g, '<em>$1</em>');
         escaped = escaped.replace(/`([^`]+)`/g, '<code style="background:rgba(255,255,255,0.08);padding:2px 5px;border-radius:4px;font-family:var(--font-display);font-size:.82rem;">$1</code>');
         const lines = escaped.split("\n");
         let html = '';
-        let inList = false;
+        let listTag = '';
         lines.forEach(line => {
           const trimmed = line.trim();
-          if (trimmed.startsWith('- ') || trimmed.startsWith('* ') || trimmed.startsWith('• ')) {
-            if (!inList) { html += '<ul>'; inList = true; }
-            html += '<li>' + trimmed.replace(/^[-*•]\s*/, '') + '</li>';
-          } else if (trimmed.match(/^\d+\.\s/)) {
-            if (!inList) { html += '<ul>'; inList = true; }
-            html += '<li>' + trimmed.replace(/^\d+\.\s/, '') + '</li>';
-          } else {
-            if (inList) { html += '</ul>'; inList = false; }
-            if (trimmed.length > 0) {
-              html += '<p>' + trimmed + '</p>';
-            }
+          const item = trimmed.match(/^([-*•]|\d+[.)])\s+(.+)$/);
+          const nextTag = item ? (/^\d/.test(item[1]) ? 'ol' : 'ul') : '';
+          if (nextTag !== listTag) {
+            if (listTag) html += '</' + listTag + '>';
+            if (nextTag) html += '<' + nextTag + '>';
+            listTag = nextTag;
           }
+          if (item) html += '<li>' + item[2] + '</li>';
+          else if (/^#{1,6}\s/.test(trimmed)) html += '<h4>' + trimmed.replace(/^#+\s+/, '') + '</h4>';
+          else if (trimmed) html += '<p>' + trimmed + '</p>';
         });
-        if (inList) html += '</ul>';
+        if (listTag) html += '</' + listTag + '>';
         return html;
       }
 
@@ -863,10 +660,10 @@
 
     /* Floating Bot Launcher & Continuous Animated Prompts */
     const PROMPT_MESSAGES = [
-      "Ask anything about Ved ✨",
-      "Ask about Ved's skills & projects 🚀",
-      "Ask about education & experience 🎓",
-      "Why should you hire Ved? 💡"
+      "Ask anything about Ved " + uiIcon("chat"),
+      "Ask about Ved's skills & projects " + uiIcon("folder"),
+      "Ask about education & experience " + uiIcon("cap"),
+      "Why should you hire Ved? " + uiIcon("briefcase")
     ];
     let promptMsgIdx = 0;
     const botBubbleText = document.getElementById("bot-bubble-text");
@@ -875,7 +672,7 @@
         promptMsgIdx = (promptMsgIdx + 1) % PROMPT_MESSAGES.length;
         botBubbleText.style.opacity = '0';
         setTimeout(() => {
-          botBubbleText.textContent = PROMPT_MESSAGES[promptMsgIdx];
+          botBubbleText.innerHTML = PROMPT_MESSAGES[promptMsgIdx];
           botBubbleText.style.opacity = '1';
         }, 300);
       }, 4000);
@@ -986,13 +783,15 @@
       const html = document.documentElement;
       const isLight = html.getAttribute("data-theme") === "light";
       html.setAttribute("data-theme", isLight ? "dark" : "light");
-      e.currentTarget.textContent = isLight ? "🌙" : "☀️";
+      e.currentTarget.innerHTML = uiIcon(isLight ? "moon" : "sun");
+      e.currentTarget.setAttribute("aria-pressed", String(!isLight));
       try { sfx.click(); } catch (err) { }
     });
 
     document.getElementById("sound-toggle").addEventListener("click", (e) => {
       soundOn = !soundOn;
-      e.currentTarget.textContent = soundOn ? "🔊" : "🔇";
+      e.currentTarget.innerHTML = uiIcon(soundOn ? "volume" : "mute");
+      e.currentTarget.setAttribute("aria-pressed", String(soundOn));
       if (soundOn) { try { sfx.click(); } catch (err) { } }
     });
 
@@ -1011,7 +810,7 @@
       });
     });
     document.addEventListener("click", (e) => {
-      if (!wpPicker.contains(e.target) && e.target.id !== "wallpaper-btn") {
+      if (!wpPicker.contains(e.target) && !e.target.closest("#wallpaper-btn")) {
         wpPicker.classList.add("hidden");
       }
     });
