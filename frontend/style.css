@@ -1713,6 +1713,19 @@
       margin-bottom: 0;
     }
 
+    .ai-msg-bubble h4 {
+      margin: 1.1rem 0 .35rem;
+      padding-top: .75rem;
+      border-top: 1px solid var(--line);
+      font-size: 1rem;
+      line-height: 1.35;
+    }
+    .ai-msg-bubble h4:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border: 0;
+    }
+    .ai-msg-bubble ol,
     .ai-msg-bubble ul {
       margin: 4px 0;
       padding-left: 18px;
@@ -1862,3 +1875,30 @@
         padding: 8px 10px;
       }
     }
+
+.wp-strata {background: #152c30 url("wallpapers/strata.svg") center / cover;}
+.wp-orbit {background: #152c30 url("wallpapers/orbit.svg") center / cover;}
+.wp-traces {background: #152c30 url("wallpapers/traces.svg") center / cover;}
+.desk-title {position:absolute;top:9%;right:7%;z-index:1;color:#eff6ed;text-align:right;pointer-events:none;text-shadow:0 1px 4px #122626}
+.desk-title p {font:500 14px var(--font-display);margin:0 0 8px}
+.desk-title h1 {font:500 clamp(34px,5vw,82px)/1 Georgia,serif;letter-spacing:-.055em;margin:0}
+.dossier {max-width:72ch;margin:auto;line-height:1.6}
+.dossier h3,.dossier h4 {letter-spacing:-.025em}
+.dossier article {border-top:1px solid var(--line);padding:16px 0}
+.dossier article h4 {margin:5px 0}
+.dossier a,.contact-side a {color:var(--sky)}
+.dossier dl {display:grid;grid-template-columns:auto 1fr;gap:12px 20px}
+.dossier dt {font-weight:700}
+.dossier dd {margin:0}
+.profile-photo {width:82px;height:82px;object-fit:cover;border-radius:50%;margin-bottom:16px}
+.resume-preview {width:100%;height:65vh;border:0}
+#wallpaper-picker {max-width:calc(100vw - 20px);flex-wrap:wrap}
+#wallpaper-picker button {position:relative;overflow:hidden}
+.bot-pulse-ring,.bot-speech-bubble {display:none!important}
+:focus-visible {outline:2px solid var(--sky);outline-offset:2px}
+@media(max-width:760px){.desk-title {top:20px;left:20px;right:auto;text-align:left}#icons {top:105px;overflow:auto;align-content:start}.dossier dl {display:block}.dossier dd {margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after {animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.icon-library { position: absolute; width: 0; height: 0; overflow: hidden; }
+.ui-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -.14em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.tb-icon-btn .ui-icon { width: 19px; height: 19px; }

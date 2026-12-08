@@ -14,6 +14,22 @@
 </head>
 
 <body>
+  <svg class="icon-library" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-mute" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z M16 9l6 6m0-6-6 6" /></symbol>
+    <symbol id="icon-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" /></symbol>
+    <symbol id="icon-image" viewBox="0 0 24 24"><path d="M3 4h18v16H3z M3 17l6-6 4 4 3-3 5 5 M15 8h.01" /></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z" /></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><path d="M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0z M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" /></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24"><path d="M21 4H3v13h5v4l5-4h8z M7 9h10M7 12h6" /></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M12 20S3 14 3 8.5C3 3 9 2 12 7c3-5 9-4 9 1.5C21 14 12 20 12 20Z" /></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18" /></symbol>
+    <symbol id="icon-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 3h9v11H3z" /></symbol>
+    <symbol id="icon-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z M6 12v5q6 5 12 0v-5m4-3v7" /></symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 24 24"><path d="M3 8h18v12H3z M8 8V5h8v3M3 12q9 5 18 0" /></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><path d="M7 17 18 6M8 6h10v10" /></symbol>
+    <symbol id="icon-power" viewBox="0 0 24 24"><path d="M12 2v10M7 5a9 9 0 1 0 10 0" /></symbol>
+    <symbol id="icon-restart" viewBox="0 0 24 24"><path d="M3 4v6h6 M3 10a9 9 0 1 1 1 8" /></symbol>
+  </svg>
 
   <!-- ============================================================
      BOOT SCREEN
@@ -32,20 +48,21 @@
      DESKTOP
      ============================================================ -->
   <div id="desktop">
-    <div id="wallpaper" class="wp-blueprint"></div>
+    <div id="wallpaper" class="wp-strata"></div>
+    <header class="desk-title"><p>Full-stack developer</p><h1>Ved Vishwakarma</h1></header>
 
     <nav id="icons" aria-label="Desktop folders"></nav>
 
     <div id="windows-layer"></div>
 
     <footer id="taskbar" role="toolbar" aria-label="Taskbar">
-      <button class="power-btn" id="power-btn" aria-label="Power off">⏻</button>
+      <button class="power-btn" id="power-btn" aria-label="Power off"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-power"></use></svg></button>
       <div class="taskbar-divider"></div>
       <div id="tray" aria-label="Open windows"></div>
       <div class="taskbar-right">
-        <button class="tb-icon-btn" id="sound-toggle" aria-label="Toggle sound">🔇</button>
-        <button class="tb-icon-btn" id="wallpaper-btn" aria-label="Change wallpaper">🖼️</button>
-        <button class="tb-icon-btn" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        <button class="tb-icon-btn" id="sound-toggle" aria-pressed="false" aria-label="Toggle sound"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-mute"></use></svg></button>
+        <button class="tb-icon-btn" id="wallpaper-btn" aria-label="Change wallpaper"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-image"></use></svg></button>
+        <button class="tb-icon-btn" id="theme-toggle" aria-pressed="false" aria-label="Toggle theme"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-moon"></use></svg></button>
         <div class="clock-block">
           <div class="clock-time" id="clock-time">--:--</div>
           <div class="clock-date" id="clock-date">--- -- ----</div>
@@ -54,7 +71,10 @@
     </footer>
 
     <div id="wallpaper-picker" class="hidden" role="dialog" aria-label="Wallpaper picker">
-      <button class="wp-swatch wp-blueprint selected" data-wp="wp-blueprint" aria-label="Blueprint wallpaper"></button>
+      <button title="strata" aria-label="strata wallpaper" class="wp-swatch wp-strata selected" data-wp="wp-strata"></button>
+      <button title="orbit" aria-label="orbit wallpaper" class="wp-swatch wp-orbit" data-wp="wp-orbit"></button>
+      <button title="traces" aria-label="traces wallpaper" class="wp-swatch wp-traces" data-wp="wp-traces"></button>
+      <button class="wp-swatch wp-blueprint" data-wp="wp-blueprint" aria-label="Blueprint wallpaper"></button>
       <button class="wp-swatch wp-aurora" data-wp="wp-aurora" aria-label="Aurora wallpaper"></button>
       <button class="wp-swatch wp-matrix" data-wp="wp-matrix" aria-label="Matrix wallpaper"></button>
       <button class="wp-swatch wp-void" data-wp="wp-void" aria-label="Void wallpaper"></button>
@@ -67,7 +87,7 @@
       <div class="bot-float-container">
         <div class="bot-speech-bubble" id="bot-speech-bubble">
           <span class="bot-bubble-dot"></span>
-          <span class="bot-bubble-text" id="bot-bubble-text">Ask anything about Ved ✨</span>
+          <span class="bot-bubble-text" id="bot-bubble-text">Ask anything about Ved <svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-chat"></use></svg></span>
         </div>
         <div class="bot-trigger-btn" id="bot-trigger-btn" title="Ask Ved's AI Assistant">
           <div class="bot-pulse-ring"></div>
@@ -91,7 +111,7 @@
 
     <div id="shutdown-modal-backdrop">
       <div class="modal-card" role="dialog" aria-modal="true" aria-label="Shut down confirmation">
-        <div class="modal-icon">⏻</div>
+        <div class="modal-icon"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-power"></use></svg></div>
         <h4>Power off</h4>
         <p>Do you want to shut down?</p>
         <div class="modal-actions">
@@ -106,13 +126,93 @@
      THANK YOU SCREEN
      ============================================================ -->
   <div id="thankyou-screen">
-    <div class="ty-heart">❤️</div>
+    <div class="ty-heart"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-heart"></use></svg></div>
     <h2>Thank You for Visiting My Portfolio</h2>
     <p>I appreciate your time and interest in exploring my work. Feel free to connect with me for collaborations and
       opportunities. Have a wonderful day!</p>
-    <button class="restart-btn" id="restart-btn">⟲ Restart Portfolio</button>
+    <button class="restart-btn" id="restart-btn"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-restart"></use></svg> Restart Portfolio</button>
   </div>
 
+  <template id="profile-About">
+    <section class="win-section dossier"><img class="profile-photo" src="pfp.jpg" alt="Ved Vishwakarma">
+      <h3>Ved Vishwakarma</h3>
+      <p>I’m a full-stack developer pursuing a B.Tech in Computer Science Engineering at Kanpur Institute of Technology. I work with React, Python and PostgreSQL to build responsive interfaces, design APIs and manage relational data. My approach to software development draws on data structures, object-oriented programming and automated testing.</p>
+    </section>
+  </template>
+  <template id="profile-Education">
+    <section class="win-section dossier"><h3>B.Tech in Computer Science Engineering</h3>
+      <p>2023–2027</p>
+      <p>Kanpur Institute of Technology, Kanpur, Uttar Pradesh</p></section>
+  </template>
+  <template id="profile-CP">
+    <section class="win-section dossier"><h3>Competitive programming</h3>
+      <p>I have solved 140+ LeetCode problems and participate in weekly contests. I also led development and technical problem-solving for a hackathon team.</p>
+      <a href="https://leetcode.com/u/vedvishwakarma/">LeetCode profile <svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-external"></use></svg></a></section>
+  </template>
+  <template id="profile-Experience">
+    <section class="win-section dossier"><h3>Commonwealth Bank</h3>
+      <p>Software Engineering Job Simulation · Forage · November 2026</p>
+      <p>Completed client- and server-side development tasks with C#, .NET, MongoDB, React, Redux and TypeScript. Practiced unit testing with xUnit and .NET.</p></section>
+  </template>
+  <template id="profile-Certifications">
+    <section class="win-section dossier"><h3>Certifications</h3>
+      <article>
+      <h4>MERN Stack Web Development</h4>
+      <p>Udemy · 2025</p>
+      <a href="https://drive.google.com/file/d/1gmTHj63fiZj9xw5NA68RFrAgHGBycaWm/view?usp=sharing">View certificate <svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-external"></use></svg></a>
+      </article>
+      <article>
+      <h4>EA Sports Software Engineering Virtual Experience Program</h4>
+      <p>Forage · 2026</p>
+      <a href="https://drive.google.com/file/d/1XgKjxnoS9uHYarJulFDG86Tb5tUEKxlK/view?usp=sharing">View certificate <svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-external"></use></svg></a>
+      </article></section>
+  </template>
+  <template id="profile-Skills">
+    <section class="win-section dossier"><h3>Technical skills</h3>
+      <dl>
+      <dt>Frontend</dt>
+      <dd>HTML, CSS, JavaScript, React</dd>
+      <dt>Backend</dt>
+      <dd>Python, REST APIs</dd>
+      <dt>Databases</dt>
+      <dd>PostgreSQL, MySQL, Supabase</dd>
+      <dt>AI & LLM</dt>
+      <dd>MCP, LLM API integration, Claude Code</dd>
+      <dt>Programming</dt>
+      <dd>C++, Python, TypeScript</dd>
+      <dt>Core concepts</dt>
+      <dd>Data structures and algorithms, object-oriented programming</dd>
+      <dt>Tools</dt>
+      <dd>Git, GitHub, Figma, pytest</dd>
+      </dl></section>
+  </template>
+  <template id="profile-Projects">
+    <section class="win-section dossier"><h3>Selected projects</h3>
+      <article>
+      <small>December 2026 · React / Supabase / PostgreSQL</small>
+      <h4>Equipment Rental Website</h4>
+      <p>A bilingual booking site with an owner desk for orders, pickups, returns and payments. PostgreSQL functions handle availability, rate limits and rollback, with row-level security.</p>
+      </article>
+      <article>
+      <small>November 2026 · Python / MCP / httpx / pytest</small>
+      <h4>GitHub MCP Server</h4>
+      <p>Seven tools and one resource let Claude Desktop and Cursor query repositories, files, issues and pull requests. The async client caches results for 60 seconds and supports optional AI pull request summaries. Covered by 19 passing pytest tests.</p>
+      </article>
+      <article>
+      <small>March–August 2025 · React / Python / Supabase / PostgreSQL / Groq</small>
+      <h4>ZuxterX</h4>
+      <p>An AI study platform for up to 100 students with automated notes, summaries, collaboration, interactive 3D visuals and PDF export.</p>
+      <a href="https://zuxter-x.vercel.app/">Live demo <svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-external"></use></svg></a> · <a href="https://github.com/vedvishwakarma9120/ZuxterX">Source <svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#icon-external"></use></svg></a>
+      </article></section>
+  </template>
+  <template id="profile-Resume">
+    <section class="win-section dossier"><h3>Ved Vishwakarma</h3>
+      <p>
+      <a download="Ved Vishwakarma Resume.pdf" href="resume.pdf">Download resume (PDF)</a>
+      </p>
+      <iframe class="resume-preview" title="Ved Vishwakarma resume" src="resume.pdf">
+      </iframe></section>
+  </template>
   <script src="script.js"></script>
 </body>
 </html>

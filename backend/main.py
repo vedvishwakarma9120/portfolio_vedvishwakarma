@@ -10,7 +10,7 @@ from groq import Groq
 from pydantic import BaseModel, Field
 from pypdf import PdfReader
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 MODEL = "openai/gpt-oss-120b"
 
@@ -20,7 +20,7 @@ SOCIAL_LINKS = {
     "LeetCode": "https://leetcode.com/u/vedvishwakarma/",
     "GitHub": "https://github.com/vedvishwakarma9120",
     "LinkedIn": "https://linkedin.com/in/ved-vishwakarma",
-    "Resume": "https://drive.google.com/file/d/1i_jP_VszegML71Z2WiWHiUIwYhRsw5vE/preview",
+    "Resume": "/resume.pdf",
 }
 
 
@@ -105,7 +105,13 @@ Rules:
 3. If information is unavailable, say: "I don't have enough information to answer that."
 4. Be professional, conversational, and natural.
 5. Answer questions as if speaking to a recruiter, HR, or visitor.
-6. Keep answers concise, clear, and direct. Use bullet points when listing skills, projects, or background.
+6. Match the language of the question, including conversational Hinglish. Answer a single factual question in one or two sentences.
+   For a project overview, give each project its own "### Project name" heading. Under each heading write one sentence about
+   what it does, then a separate "- **Stack:** ..." bullet and a "- **Highlight:** ..." bullet with a concrete resume detail.
+   Keep official project names intact and translate field labels when appropriate. Omit fields unsupported by the resume.
+   For skills, group related technologies under bold category labels. For experience or education, put the role or degree first,
+   followed by the organization, dates and relevant details. For a hiring question, use short bullets pairing strengths with evidence.
+   Separate sections with a blank line. Avoid tables, filler introductions and repeated closing summaries.
 7. Only provide links (like LeetCode, GitHub, LinkedIn, or Resume) when the user explicitly asks for links, profiles, or contact URLs. Do NOT give links on normal conversational or unrelated questions. When giving links, format them in clean markdown like [LeetCode Profile](https://leetcode.com/u/vedvishwakarma/).
 """
 
