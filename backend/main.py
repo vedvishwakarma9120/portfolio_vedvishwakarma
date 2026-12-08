@@ -11,9 +11,22 @@ from pypdf import PdfReader
 
 load_dotenv()
 
-client = Groq(
-    api_key=os.getenv("GROQ_API_KEY")
-)
+class AssistantNotConfigured(RuntimeError):
+    pass
+
+
+_client = None
+
+
+# Created on first use so a missing key disables only the chat, not the whole site.
+def get_client():
+    global _client
+    if _client is None:
+        api_key = os.getenv("GROQ_API_KEY")
+        if not api_key:
+            raise AssistantNotConfigured("GROQ_API_KEY is not set")
+        _client = Groq(api_key=api_key)
+    return _client
 
 model = "openai/gpt-oss-120b"
 app = FastAPI(title="Ved AI Portfolio Assistant")
@@ -85,7 +98,7 @@ Rules:
 7. Only provide links (like LeetCode, GitHub, LinkedIn, or Resume) when the user explicitly asks for links, profiles, or contact URLs. Do NOT give links on normal conversational or unrelated questions. When giving links, format them in clean markdown like [LeetCode Profile](https://leetcode.com/u/vedvishwakarma/).
 """
 
-    stream = client.chat.completions.create(
+    stream = get_client().chat.completions.create(
         model=model,
         messages=[
             {
@@ -124,7 +137,7 @@ Rules:
 7. Only provide links (like LeetCode, GitHub, LinkedIn, or Resume) when the user explicitly asks for links, profiles, or contact URLs. Do NOT give links on normal conversational or unrelated questions. When giving links, format them in clean markdown like [LeetCode Profile](https://leetcode.com/u/vedvishwakarma/).
 """
 
-    response = client.chat.completions.create(
+    response = get_client().chat.completions.create(
         model=model,
         messages=[
             {
@@ -189,7 +202,7 @@ def parse_resume(resume_text):
     response_format={
         "type": "json_object"
     }
-    response=client.chat.completions.create(model=model, messages=messages, response_format=response_format)
+    response=get_client().chat.completions.create(model=model, messages=messages, response_format=response_format)
     raw_output = response.choices[0].message.content
     data = json.loads(raw_output)
     resume = Resume(**data)
@@ -234,16 +247,17 @@ from fastapi.staticfiles import StaticFiles
 
 @app.post("/chat")
 def chat(request: ChatRequest):
-    try:
-        resume = get_parsed_resume()
-        return StreamingResponse(
-            stream_ask_candidate(request.question, resume),
-            media_type="text/plain"
-        )
-    except Exception as e:
-        def error_gen():
-            yield f"Error answering question: {str(e)}"
-        return StreamingResponse(error_gen(), media_type="text/plain")
+    def answer():
+        try:
+            resume = get_parsed_resume()
+            yield from stream_ask_candidate(request.question, resume)
+        except AssistantNotConfigured:
+            yield "The AI assistant isn't configured yet. Please reach out to Ved directly through the Contact window."
+        except Exception as e:
+            print(f"Chat request failed: {e!r}")
+            yield "Sorry, I couldn't answer that right now. Please try again in a moment."
+
+    return StreamingResponse(answer(), media_type="text/plain")
 
 frontend_dir = Path(__file__).parent.parent / "frontend"
 if frontend_dir.exists():
